@@ -1,1 +1,2 @@
 ﻿Hello, git!
+I am a data analyst and I'm looking to use GitHub to upload relevant files.
